@@ -23,12 +23,12 @@ public class CrapsGame
             if(sum == 7 || sum == 11)
             {
                 System.out.println("  " + die1 + "       " + die2 + "      " + sum);
-                System.out.println("You win!");
+                System.out.println("You win with a natural!");
             }
             else if(sum == 2 || sum == 3 || sum == 12)
             {
                 System.out.println("  " + die1 + "       " + die2 + "      " + sum);
-                System.out.println("You lose!");
+                System.out.println("You crapped out!");
             }
             else
             {
@@ -46,13 +46,18 @@ public class CrapsGame
 
                     if(sum == point)
                     {
-                        System.out.println("You win!");
+                        System.out.println("You made point and win!");
                         pointSum = true;
                     }
                     else if(sum == 7)
                     {
-                        System.out.println("You lose!");
+                        System.out.println("You got a 7, you lose!");
                         pointSum = true;
+                    }
+                    else
+                    {
+                        System.out.println("Trying for point.");
+                        pointSum = false;
                     }
                 }
             }
