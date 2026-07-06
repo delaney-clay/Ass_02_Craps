@@ -17,23 +17,23 @@ public class CrapsGame
             int die1 = generator.nextInt(6) + 1;
             int die2 = generator.nextInt(6) + 1;
             int sum = die1 + die2;
-            System.out.println("Die 1\tDie 2\tSum");
-            System.out.println("-----------------------------------");
+            System.out.println("Die 1   Die 2   Sum");
+            System.out.println("--------------------");
 
             if(sum == 7 || sum == 11)
             {
-                System.out.println(die1 + "\t" + die2 + "\t" + sum);
+                System.out.println("  " + die1 + "       " + die2 + "      " + sum);
                 System.out.println("You win!");
             }
             else if(sum == 2 || sum == 3 || sum == 12)
             {
-                System.out.println(die1 + "\t" + die2 + "\t" + sum);
+                System.out.println("  " + die1 + "       " + die2 + "      " + sum);
                 System.out.println("You lose!");
             }
             else
             {
                 int point = sum;
-                System.out.println(die1 + "\t" + die2 + "\t" + sum);
+                System.out.println("  " + die1 + "       " + die2 + "      " + sum);
                 System.out.println("Point is " + point);
 
                 boolean pointSum = false;
@@ -42,7 +42,7 @@ public class CrapsGame
                     die1 = generator.nextInt(6) + 1;
                     die2 = generator.nextInt(6) + 1;
                     sum = die1 + die2;
-                    System.out.println(die1 + "\t" + die2 + "\t" + sum);
+                    System.out.println("  " + die1 + "       " + die2 + "      " + sum);
 
                     if(sum == point)
                     {
